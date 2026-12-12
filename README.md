@@ -1,2 +1,2 @@
 # Acm
-xcpc代码模板
+Zzzth xcpc代码模板
